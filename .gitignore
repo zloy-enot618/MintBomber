@@ -1,0 +1,4 @@
+ui/bin
+ui/obj
+python/__pycache__
+.compiled
