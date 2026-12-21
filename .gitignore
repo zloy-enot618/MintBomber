@@ -2,3 +2,5 @@ ui/bin
 ui/obj
 python/__pycache__
 .compiled
+.launcher/obj
+.launcher/bin
